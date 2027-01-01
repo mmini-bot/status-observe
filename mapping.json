@@ -1,0 +1,151 @@
+{
+  "group": "status-observe",
+  "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)",
+  "member_count": 24,
+  "members": [
+    {
+      "n": 5,
+      "before": "status-diff",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 6,
+      "before": "status-timeline",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 7,
+      "before": "status-presence",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 8,
+      "before": "status-visibility",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 17,
+      "before": "status-coappear",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 21,
+      "before": "status-level-track",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 27,
+      "before": "status-availability-track",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 37,
+      "before": "status-roster",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 45,
+      "before": "status-everywhere",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 46,
+      "before": "status-once",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 47,
+      "before": "status-progress-track",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 55,
+      "before": "status-count",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 56,
+      "before": "status-level-groups",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 57,
+      "before": "status-phase-groups",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 73,
+      "before": "status-availability-groups",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 74,
+      "before": "status-process-groups",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 75,
+      "before": "status-sequence",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 76,
+      "before": "status-stable",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 77,
+      "before": "status-hang",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 79,
+      "before": "status-step-groups",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 96,
+      "before": "status-step-track",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 97,
+      "before": "status-process-track",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 98,
+      "before": "status-steps-total-groups",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    },
+    {
+      "n": 99,
+      "before": "status-withheld",
+      "after": "status-observe",
+      "milestone": "No corresponding item in the overall roadmap (AgentStatus snapshot observation; not force-mapped)"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"agent_id":"agent-7f3a","availability":{"effective":"busy","hang_suspected":false,"heartbeat_age_ms":1840,"process":"running","since":"2026-12-27T10:14:03Z"},"level":"progress","progress":{"last_progress_age_ms":9200,"phase":"testing","step":14,"steps_total":20},"schema":1,"withheld":[]}
